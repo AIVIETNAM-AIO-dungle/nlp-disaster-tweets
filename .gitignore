@@ -1,0 +1,25 @@
+# Data (Kaggle competition files — do not commit)
+data/*.csv
+!data/.gitkeep
+
+# Submissions
+submission*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Models / caches
+*.pt
+*.bin
+.cache/
+wandb/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
